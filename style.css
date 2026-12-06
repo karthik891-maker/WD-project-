@@ -1,0 +1,265 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fbfaf6;
+    color: #243b36;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background-color: #fbfaf6;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #24483f;
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #53645e;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c47d55;
+}
+
+.hero {
+    height: 650px;
+    position: relative;
+    color: white;
+    background-color: #24483f;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 75px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.hero-content a {
+    display: inline-block;
+    background-color: #fbfaf6;
+    color: #24483f;
+    padding: 13px 22px;
+    margin-top: 15px;
+}
+
+.hero-content a:hover {
+    background-color: #e8b58d;
+}
+
+#experience {
+    padding: 110px 10%;
+}
+
+#experience h2 {
+    font-family: Georgia, serif;
+    font-size: 50px;
+    color: #24483f;
+    margin-bottom: 25px;
+}
+
+#experience p {
+    max-width: 600px;
+    color: #6a7770;
+    font-size: 15px;
+}
+
+#destinations {
+    padding: 50px 7% 110px;
+}
+
+#destinations h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    color: #24483f;
+    margin-bottom: 10px;
+}
+
+#destinations > p {
+    color: #748078;
+    margin-bottom: 30px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.destination-card {
+    background-color: white;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #24483f;
+    margin: 10px 15px 0;
+}
+
+.destination-card p {
+    color: #748078;
+    margin: 5px 15px;
+    font-size: 13px;
+}
+
+.destination-card a {
+    display: inline-block;
+    background-color: #24483f;
+    color: white;
+    padding: 8px 18px;
+    margin: 10px 15px;
+    font-size: 12px;
+}
+
+.destination-card a:hover {
+    background-color: #c47d55;
+}
+
+.quote {
+    background-color: #24483f;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.quote h2 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.quote p {
+    color: #e8b58d;
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+#planner {
+    padding: 100px 8%;
+}
+
+#planner h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #24483f;
+    margin-bottom: 20px;
+}
+
+#planner p {
+    color: #718078;
+    margin-bottom: 20px;
+}
+
+form {
+    background-color: #f2f0e8;
+    padding: 30px;
+    max-width: 600px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #42574f;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #deded3;
+    background-color: white;
+    font-size: 13px;
+}
+
+form button {
+    width: 100%;
+    padding: 15px;
+    background-color: #24483f;
+    color: white;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #38685a;
+}
+
+footer {
+    background-color: #f2f0e8;
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer h2 {
+    color: #24483f;
+}
+
+footer p {
+    font-size: 12px;
+    color: #78837d;
+}
+
+footer a {
+    color: #78837d;
+    font-size: 12px;
+}
